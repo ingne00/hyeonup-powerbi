@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>현업 파워BI · Power BI on the Job · 現場のPower BI — 실습 파일</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--ink:#14161a;--muted:#5b6270;--line:#e3e5ea;--accent:#f2c811;--bg:#fafaf7}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans JP","Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+main{max-width:760px;margin:0 auto;padding:48px 22px 80px}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 .4em;letter-spacing:-.01em}
+h2{font-size:1.25rem;margin:2.4em 0 .6em;padding-top:1.2em;border-top:1px solid var(--line)}
+.lead{color:var(--muted);margin:0 0 1.5em}
+.dl{display:inline-block;margin:.3em 0 .6em;padding:.65em 1.1em;background:var(--ink);color:#fff;text-decoration:none;border-radius:8px;font-weight:600}
+.dl:hover{background:#000}
+.dl small{font-weight:400;opacity:.75;margin-left:.4em}
+ol{padding-left:1.3em}
+code{background:#eef0f3;padding:.1em .35em;border-radius:4px;font-size:.92em}
+.bar{height:6px;background:var(--accent);border-radius:3px;width:64px;margin-bottom:22px}
+form{display:grid;gap:.7em;margin-top:.8em}
+input,select,textarea{font:inherit;padding:.6em .7em;border:1px solid #cfd3da;border-radius:8px;background:#fff;width:100%}
+textarea{min-height:140px}
+button{font:inherit;font-weight:600;padding:.7em 1.1em;border:0;border-radius:8px;background:var(--accent);color:var(--ink);cursor:pointer;justify-self:start}
+.hp{display:none}
+footer{margin-top:3em;color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<main>
+<div class="bar"></div>
+<h1>현업 파워BI 실습 파일<br><span style="font-weight:500">Power BI on the Job · 現場のPower BI</span></h1>
+<p class="lead">가상 회사 <b>루노바 트레이딩(Lunova Trading)</b>의 실습 데이터입니다. 데이터에 나오는 회사·거래처·상품·사람은 모두 지어낸 것입니다.</p>
+
+<h2 id="ko">한국어판 「현업 파워BI」 시리즈</h2>
+<a class="dl" href="downloads/lunova_practice_ko.zip" download>lunova_practice_ko.zip 내려받기<small>약 5MB</small></a>
+<ol>
+<li><code>C:\lunova</code> 처럼 짧은 경로에 압축을 풉니다.</li>
+<li>실습 CSV는 <code>pbi-book\data\out\light</code> 폴더에 있습니다. 책의 Python 검산 코드는 <code>C:\lunova</code> 에서 그대로 실행됩니다.</li>
+</ol>
+<p>한 파일로 시리즈 6권(영업팀·고객분석·마케팅·재무·경영관리·인사팀·구매·물류 BI)을 모두 실습할 수 있습니다. 고객분석 BI 14장의 성능 실습용 대용량 데이터는 압축 안의 생성기로 만듭니다(<code>pbi-book\data\README.md</code> 1절).</p>
+
+<h2 id="en">English edition — <i>Power BI on the Job</i></h2>
+<a class="dl" href="downloads/lunova_practice_en.zip" download>Download lunova_practice_en.zip<small>about 5 MB</small></a>
+<ol>
+<li>Unzip to a short path such as <code>C:\lunova</code>.</li>
+<li>The CSV files are in <code>pbi-book\data\out\en\light</code>. Run the book's Python check scripts from <code>C:\lunova</code>.</li>
+</ol>
+
+<h2 id="ja">日本語版『現場のPower BI』</h2>
+<a class="dl" href="downloads/lunova_practice_ja.zip" download>lunova_practice_ja.zip をダウンロード<small>約5MB</small></a>
+<ol>
+<li><code>C:\lunova</code> のような短いパスに展開します。</li>
+<li>CSV は <code>pbi-book\data\out\ja\light</code> にあります。本書の Python 検算コードは <code>C:\lunova</code> で実行します。</li>
+</ol>
+
+<h2 id="errata">정오표 · Errata · 正誤表</h2>
+<p>아직 등록된 정오가 없습니다. / No errata yet. / まだ正誤はありません。</p>
+
+<h2 id="contact">문의 · Contact · お問い合わせ</h2>
+<p>책 내용, 실습 파일, 오탈자에 대해 알려 주세요. / Questions or typos about the books and files. / 本の内容・サンプルファイル・誤植について。</p>
+<form name="contact" method="POST" data-netlify="true" netlify-honeypot="company" action="/thanks.html">
+<input type="hidden" name="form-name" value="contact">
+<p class="hp"><label>Company <input name="company"></label></p>
+<select name="edition" aria-label="Edition">
+<option value="ko">한국어판 · 현업 파워BI</option>
+<option value="en">English · Power BI on the Job</option>
+<option value="ja">日本語版 · 現場のPower BI</option>
+</select>
+<input name="email" type="email" placeholder="이메일 / Email / メール (답장용 · for reply)" aria-label="Email">
+<textarea name="message" required placeholder="책 권수와 쪽, 내용 / Book, page and message / 巻・ページと内容" aria-label="Message"></textarea>
+<button type="submit">보내기 · Send · 送信</button>
+</form>
+
+<h2 id="license">사용 조건 · License · 利用条件</h2>
+<p>책을 산 독자는 학습과 업무 연습에 자유롭게 쓸 수 있습니다. 데이터와 생성기 코드를 그대로 다시 팔 수는 없습니다.<br>
+Readers may use these files freely for learning and practice. Do not resell the data or the generator.<br>
+本書の読者は学習と業務の練習に自由に使えます。データと生成ツールの再販売はできません。</p>
+
+<footer>Microsoft, Power BI, Excel are trademarks of the Microsoft group of companies. This site is not affiliated with Microsoft. · NIGUS</footer>
+</main>
+</body>
+</html>
